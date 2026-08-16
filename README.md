@@ -633,7 +633,7 @@ Copyright (c) 2026 Taiki Ishii
 
 ```text
 microbit_raygun by Taiki Ishii — MIT (code) / CC BY 4.0 (hardware)
-https://github.com/<your-account>/microbit_raygun
+https://github.com/taikiishii/microbit_raygun
 ```
 
 ### 第三者の素材について
