@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "00_MyFootPrintLibrary")(type "KiCad")(uri "${KIPRJMOD}/../library/00_MyFootPrintLibrary.pretty")(options "")(descr "microbit_raygun 独自フットプリント"))
+)

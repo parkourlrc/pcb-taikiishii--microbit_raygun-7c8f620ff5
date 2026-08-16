@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "00_MyLibrary")(type "KiCad")(uri "${KIPRJMOD}/../library/00_MyLibrary.kicad_sym")(options "")(descr "microbit_raygun 独自シンボル"))
+)
