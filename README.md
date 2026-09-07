@@ -9,6 +9,17 @@ micro:bit と赤外線を使った射的ゲームです。銃・的・得点表�
 
 最大 3 丁（白 / 青 / 赤）の銃で対戦できます。
 
+<table>
+<tr>
+<td width="160"><img src="docs/images/qrcode.png" width="150" alt="リポジトリの QR コード"></td>
+<td>
+<b>このページを共有するための QR コードです。</b><br>
+イベントや勉強会で、参加者に作り方を持ち帰ってもらうときに使ってください。<br><br>
+<a href="https://github.com/taikiishii/microbit_raygun">https://github.com/taikiishii/microbit_raygun</a>
+</td>
+</tr>
+</table>
+
 > **📷 写真は準備中です。** 完成写真と組み立て途中の写真は追って追加します。
 
 ---
